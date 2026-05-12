@@ -1,0 +1,127 @@
+/* STYLE HALAMAN 2 - GAYA BERBEDA */
+
+body {
+    background-color: #f0f4f8;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.article-detail-page {
+    background: linear-gradient(to bottom, #f8f9fa 0%, #eef2f5 100%);
+    min-height: 100vh;
+}
+
+.category-badge {
+    background: #2c5f58;
+    color: white;
+    padding: 6px 18px;
+    /* Bentuk tidak bulat penuh */
+    border-top-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+.article-title {
+    font-size: 2.3rem;
+    font-weight: 800;
+    color: #1a3c38;
+    line-height: 1.3;
+}
+
+.divider {
+    width: 100px;
+    height: 4px;
+    background: #2c5f58;
+}
+
+/* 👇👇👇 UKURAN GAMBAR SEDANG 👇👇👇 */
+.featured-image {
+    max-width: 75%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 30px;
+    transform: translateY(-10px); /* Gambar agak naik */
+}
+
+.featured-image img {
+    /* Bentuk sudut unik */
+    border-top-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    height: auto;
+    border: 8px solid #fff; /* Bingkai putih tebal */
+}
+/* 👆👆👆 SAMPAI SINI 👆👆👆 */
+
+.article-content {
+    background: #ffffff;
+    padding: 40px;
+    /* Bentuk kotak konten */
+    border-top-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.07);
+    border: 1px solid #e0e0e0;
+}
+
+/* Huruf pertama besar (Drop Cap) */
+.drop-cap {
+    float: left;
+    font-size: 4.5rem;
+    line-height: 0.8;
+    font-weight: 800;
+    color: #2c5f58;
+    margin-right: 10px;
+    margin-top: 10px;
+}
+
+.lead-paragraph {
+    font-size: 1.15rem;
+    color: #444;
+    line-height: 1.8;
+}
+
+.article-content p {
+    font-size: 1.05rem;
+    line-height: 1.9;
+    color: #333;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+/* Quote bentuk bubble */
+.custom-quote {
+    background: #f8fafa;
+    border: 1px solid #d1e7e3;
+    padding: 20px 25px;
+    margin: 30px auto;
+    width: 90%;
+    position: relative;
+    /* Bentuk gelembung */
+    border-radius: 20px;
+    border-bottom-left-radius: 5px;
+}
+
+.custom-quote p {
+    font-size: 1.1rem !important;
+    color: #2c5f58 !important;
+    font-weight: 600;
+    font-style: italic;
+    margin: 0;
+}
+
+.back-button {
+    background: #2c5f58;
+    color: white !important;
+    padding: 12px 35px;
+    border-top-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.back-button:hover {
+    background: #1a3c38;
+    transform: translateX(-5px);
+}

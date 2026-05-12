@@ -1,0 +1,131 @@
+/* STYLE UNTUK HALAMAN DETAIL ARTIKEL */
+
+.article-detail-page {
+    background: linear-gradient(to bottom, #f8f9fa 0%, #eef2f5 100%);
+    min-height: 100vh;
+}
+
+.category-badge {
+    background: linear-gradient(135deg, #2c5f58, #3a7c73);
+    color: white;
+    padding: 6px 18px;
+    border-radius: 50px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.article-title {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #1a3c38;
+    line-height: 1.2;
+}
+
+.divider {
+    width: 100px;
+    height: 4px;
+    background: linear-gradient(90deg, #2c5f58, #3a7c73);
+    border-radius: 2px;
+}
+
+/*UKURAN GAMBAR DI HALAMAN DETAIL */
+
+.featured-image {
+    max-width: 60%; 
+    margin-left: auto;
+    margin-right: auto; 
+    margin-bottom: 30px;
+}
+
+.featured-image img {
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    width: 100%;
+    height: auto; 
+    object-fit: cover;
+}
+
+
+.featured-image img {
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+    transition: transform 0.4s ease;
+}
+
+.featured-image img:hover {
+    transform: scale(1.01);
+}
+
+.article-content {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    margin-top: -20px;
+    position: relative;
+    z-index: 2;
+}
+
+.lead-paragraph {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #2c5f58;
+    border-left: 5px solid #3a7c73;
+    padding-left: 20px;
+    margin-bottom: 25px;
+}
+
+.article-content p {
+    font-size: 1.05rem;
+    line-height: 1.9;
+    color: #444;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+.custom-quote {
+    background: #f0f7f6;
+    border-left: 5px solid #2c5f58;
+    padding: 25px;
+    margin: 30px 0;
+    border-radius: 12px;
+    font-style: italic;
+    position: relative;
+}
+
+.custom-quote i {
+    font-size: 3rem;
+    color: rgba(44, 95, 88, 0.2);
+    position: absolute;
+    top: -10px;
+    left: 20px;
+}
+
+.custom-quote p {
+    position: relative;
+    z-index: 2;
+    font-size: 1.1rem !important;
+    color: #1a3c38 !important;
+    font-weight: 600;
+    padding-left: 40px;
+}
+
+.back-button {
+    background: linear-gradient(135deg, #2c5f58 0%, #3a7c73 100%);
+    color: white !important;
+    padding: 12px 35px;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 1rem;
+    box-shadow: 0 8px 20px rgba(44, 95, 88, 0.3);
+    transition: all 0.3s ease;
+    border: none;
+}
+
+.back-button:hover {
+    background: linear-gradient(135deg, #234b46 0%, #2c5f58 100%);
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(44, 95, 88, 0.4);
+}
